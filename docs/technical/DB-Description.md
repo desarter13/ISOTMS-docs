@@ -227,6 +227,30 @@
 | `iowa` | BOOLEAN | Признак подходит ли студент дляпрохождения тестирования Iowa | 0 — нет, 1 — да |
 | `iowa_level` | INT / VARCHAR | Уровень тестирования для Iowa | 1,2,3,5,6...|
 
+### bibles
+
+| **Имя** | **Тип** | **Описание** |
+|---|---|---|
+| id | Integer | id строки в данной таблице |
+| title | String | Название библейского отрывка (например, Psalm 136:1-9 (November)) |
+| sort_order | Integer | Число для сортировки библейских отрывков |
+| created_at | Date and time | Дата создания записи |
+| updated_at | Date and time | Дата последнего обновления записи |
+| text_primary | String| Признак использования основного текста (в выгрузке значение `no`) |
+| text_junior | String | Текст библейского отрывка для Junior |
+| text_senior | String | Текст библейского отрывка для Senior |
+
+### student_bibles
+
+| **Имя** | **Тип** | **Описание** |
+|---|---|---|
+| id | Integer | id строки в данной таблице |
+| date | Date | Дата, к которой относится запись |
+| student_year_id | Integer | id записи из таблицы `student_years` |
+| goal_check_bible_id | Integer | id библейского отрывка из таблицы `bibles` |
+| created_at | Date and time | Дата создания записи |
+| updated_at | Date and time | Дата последнего обновления записи |
+
 ## ER diagram OUTDATED !!!!
 ```mermaid
 erDiagram
