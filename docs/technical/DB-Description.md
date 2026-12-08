@@ -237,7 +237,7 @@ checkout is check up
 | sort_order | Integer | Число для сортировки библейских отрывков |
 | created_at | Date and time | Дата создания записи |
 | updated_at | Date and time | Дата последнего обновления записи |
-| text_primary | String| Признак использования основного текста (в выгрузке значение `no`) |
+| text_primary | String| Текст библейского отрывка для Primary |
 | text_junior | String | Текст библейского отрывка для Junior |
 | text_senior | String | Текст библейского отрывка для Senior |
 
