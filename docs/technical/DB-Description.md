@@ -1,5 +1,6 @@
 ## Таблицы
 записи created_at and updated_at несут технический характер 
+checkout is check up
 ### academic_periods
 | Имя | Тип | Описание |
 |-------|-------|-------|
